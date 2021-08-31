@@ -95,11 +95,11 @@ please do not abuse this api as this will cause your ip to be banned.
 ```
 
 ### Params
-`title` - Search skins by name
-`author` - Search skins by author name
-`keys` - Search skins by keys
-`type` - Search skins by notes type
-`limit` - Define result max length (Default: 50 / Max: 100)
+`title` - Search skins by name  
+`author` - Search skins by author name  
+`keys` - Search skins by keys  
+`type` - Search skins by notes type  
+`limit` - Define result max length (Default: 50 / Max: 100)  
 
 ### Request example
 https://osumaniaskins.com/api/search?title=a&limit=5&keys=4
