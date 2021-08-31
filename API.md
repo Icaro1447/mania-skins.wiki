@@ -103,5 +103,3 @@ please do not abuse this api as this will cause your ip to be banned.
 
 ### Request example
 https://osumaniaskins.com/api/search?title=a&limit=5&keys=4
-
-### Request e
