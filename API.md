@@ -101,5 +101,10 @@ please do not abuse this api as this will cause your ip to be banned.
 `type` - Search skins by notes type  
 `limit` - Define result max length (Default: 50 / Max: 100)  
 
+### Errors
+`400` - This means that some parameter is missing or invalid
+`404` - Bruh
+`200` - That means everything worked out
+
 ### Request example
 https://osumaniaskins.com/api/search?title=a&limit=5&keys=4
